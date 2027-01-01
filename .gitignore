@@ -1,0 +1,6 @@
+# Keep internal studio docs, QA tests and local preview out of live Vercel deploy
+docs/
+tests/
+mobile-preview.html
+.DS_Store
+Thumbs.db
