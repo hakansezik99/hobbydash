@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F172A" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Hobbydash" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Hobbydash — Eşini Bul, Senkronize Başla, Hobine Hazır Ol</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/hobbydash-logo.svg?v=13" />
+  <link rel="apple-touch-icon" href="./assets/hobbydash-logo.svg?v=13" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="./src/styles/theme.css?v=33" />
+</head>
+<body>
+  <div id="app-root" class="app-root">
+    <a href="#main-content" class="skip-link">Ana içeriğe atla</a>
+    <!-- Toast Bildirim Alanı -->
+    <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+    <!-- ================= 1. HOBBYDASH LANDING PAGE (finduoapp.com 1:1 DNA — AÇIK MOR & SAF SİYAH) ================= -->
+    <section id="screen-onboarding" class="landing-screen">
+      <header class="landing-nav">
+        <a href="#top" class="landing-brand">
+          <img src="./assets/hobbydash-logo.svg?v=13" alt="Hobbydash" class="logo-sm" width="34" height="34" />
+          <span class="wordmark">hobby<span class="wordmark-dash">dash</span></span>
+        </a>
+        <nav class="landing-links" aria-label="Ana menü">
+          <a href="#ozellikler">Özellikler</a>
+          <a href="#kesfet">Keşfet</a>
+          <a href="#topluluklar">Topluluklar</a>
+          <a href="#gizlilik">Gizlilik</a>
+        </nav>
+        <button type="button" class="pill-cta" data-open-auth>Hobbydash'e Git</button>
+      </header>
+
+      <!-- SPLIT HERO -->
+      <section id="top" class="hero-section">
+        <div class="hero-copy">
+          <h1 class="hero-display">
+            EŞİNİ BUL,<br />
+            SENKRONİZE BAŞLA,<br />
+            <span class="accent-line">HOBİNE HAZIR OL.</span>
+          </h1>
+          <p class="hero-lead">
+            İnsanların oyun, film, kitap okuma, ders çalışma ve üretim arkadaşlarını bulduğu,
+            odak odalarında buluştuğu ve birlikte kültür oluşturduğu yeni nesil
+            <span class="accent-inline">senkronize sosyal</span> platformdur. Konuş, eşleş,
+            odanı kur ve aynı saniyede başla.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" class="pill-white" data-open-auth>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+              <span>Hemen Profil Aç</span>
+            </button>
+            <button type="button" class="pill-cta lg" data-open-auth>Tarayıcıyla devam et</button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="./assets/hobbydash-mascot.jpg" alt="Hobbydash 3D Maskot" class="hero-mascot" width="520" height="520" decoding="async" />
+        </div>
+      </section>
+
+      <!-- 4'LÜ ÖZELLİK ŞERİDİ (ÜSTTE BEYAZ ÇERÇEVELİ YUVARLAK İKON ROZETİ + AÇIK MORDAN SİYAHA ERİME) -->
+      <section id="ozellikler" class="feature-strip">
+        <article class="f-card">
+          <span class="f-badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          <p>Sana uygun hobi eşlerini filtrele, aktif odaları gör ve beklemeden aynı tempoda hazır insanlarla bağlantı kur.</p>
+        </article>
+        <article class="f-card">
+          <span class="f-badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+          <p>Açık seans ilanlarına katılım talebi gönder. İlan sahibi isteğini görür ve seni doğrudan odasına ekleyebilir.</p>
+        </article>
+        <article class="f-card">
+          <span class="f-badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+          </span>
+          <p>8 farklı kategoride topluluklara katıl, 3-2-1 Play veya Pomodoro çalışma masalarında ekibinle eşzamanlı başla.</p>
+        </article>
+        <article class="f-card">
+          <span class="f-badge" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </span>
+          <p>Minimal kimliğini oluştur; diğer kişiler yalnızca isim, yaş ve temponu görür. Takdir puanınla güven inşa et.</p>
+        </article>
+      </section>
+
+      <!-- SHOWCASE 1: ARADIĞIN EŞİ ANINDA BUL -->
+      <section id="kesfet" class="showcase-row">
+        <div class="showcase-panel">
+          <h2>ARADIĞIN EŞİ<br />ANINDA BUL</h2>
+          <p>Oyun, film/dizi, kitap okuma, ders çalışma veya müzik — sadece sana uyan tempodaki kişileri gör, tek tıkla katılma talebi gönder ve saniyeler içinde sohbete başla.</p>
+        </div>
+        <div class="showcase-frame">
+          <div class="mock-card">
+            <div class="mock-user">
+              <span class="mock-avatar">K</span>
+              <div>
+                <strong>KuzeyViper</strong>
+                <span>22 yaş · Odaklı / Ciddi</span>
+              </div>
+            </div>
+            <div class="mock-msg">
+              Her akşam 21:30 gibi sakin dereceli Valorant veya 50/10 odak seansı yapıyoruz. Gelmek isteyenler ulaşsın.
+            </div>
+            <div class="mock-divider"></div>
+            <button type="button" class="pill-cta full" data-open-auth>Katılma Talebi Gönder</button>
+            <p class="mock-hint">Talep gönderdiğin anda karşı tarafa canlı bildirim gider.</p>
+            <div class="mock-stats">
+              <div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>42</span>
+              </div>
+              <div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                <span>47</span>
+              </div>
+              <div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>37</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOWCASE 2: TOPLULUKLARA KATIL -->
+      <section id="topluluklar" class="showcase-row reversed">
+        <div class="showcase-frame">
+          <div class="mock-card">
+            <div class="mock-channel-head">
+              <span class="hash">#</span>
+              <strong>film-dizi</strong>
+            </div>
+            <div class="mock-divider"></div>
+            <div class="mock-thread">
+              <div class="mock-thread-item">
+                <span class="mock-avatar sm">R</span>
+                <div>
+                  <div class="mock-t-meta"><strong>RüzgarCine</strong><span>21:14</span></div>
+                  <p>21:30 Dune Part Two Watch Party açtım, altyazılı izliyoruz.</p>
+                </div>
+              </div>
+              <div class="mock-thread-item">
+                <span class="mock-avatar sm alt">S</span>
+                <div>
+                  <div class="mock-t-meta"><strong>SudeReads</strong><span>21:16</span></div>
+                  <p>Ben hazırım, 3-2-1 Play sayacını başlatabilirsin.</p>
+                </div>
+              </div>
+              <div class="mock-thread-item">
+                <span class="mock-avatar sm">R</span>
+                <div>
+                  <div class="mock-t-meta"><strong>RüzgarCine</strong><span>21:17</span></div>
+                  <p>Oda kodunu sohbete attım, başlıyoruz.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="showcase-panel" id="gizlilik">
+          <h2>TOPLULUKLARA<br />KATIL</h2>
+          <p>8 farklı hobi kanalında canlı akışa katıl, Ders/Kitap/Üretim kategorilerinde tam ekran sessiz Co-Work masalarına otur ve sağ alt Messenger sohbetinden anlık haberleş.</p>
+        </div>
+      </section>
+
+      <!-- SIGNATURE FOOTER -->
+      <footer class="landing-footer">
+        <div class="footer-inner">
+          <div class="footer-brand-col">
+            <img src="./assets/hobbydash-logo.svg?v=13" alt="Hobbydash" class="logo-md" width="46" height="46" />
+            <p>HAKAN'S STUDIO · Senkronize hobi ve aktivite eşi platformu.</p>
+          </div>
+          <div class="footer-cols">
+            <div>
+              <h4>Ürün</h4>
+              <span>8 Aktivite Kanalı</span>
+              <span>Co-Work Masaları</span>
+              <span>3-2-1 Senkron Sayaç</span>
+            </div>
+            <div>
+              <h4>Gizlilik</h4>
+              <span>Minimal Profil</span>
+              <span>Güven Merkezi</span>
+              <span>Sıfır Kamera Baskısı</span>
+            </div>
+            <div>
+              <h4>Başla</h4>
+              <button type="button" class="footer-link-btn" data-open-auth>Hobbydash'e Gir</button>
+              <button type="button" class="footer-link-btn" data-open-auth>Profil Oluştur</button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-wordmark" aria-hidden="true">hobby<span class="wordmark-dash">dash</span></div>
+      </footer>
+
+      <!-- AUTH / PROFİL KURULUM MODALI (/finduo/lobby DNA — #0C0C0E + 2 ADIM MOR ÇUBUK) -->
+      <div id="onboarding-modal" class="auth-backdrop hidden" role="dialog" aria-modal="true" aria-label="Hobbydash Profil Kurulumu">
+        <div class="auth-card">
+          <div class="auth-head">
+            <div>
+              <h2>Hobbydash'e hoş geldin</h2>
+              <p>Eşini bul, çalışma odasına katıl ve hobine hazır ol.</p>
+            </div>
+            <button type="button" id="btn-close-auth" class="svg-icon-btn" aria-label="Kapat">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+          <div class="auth-progress"><span class="auth-progress-fill"></span></div>
+
+          <div class="auth-mode-tabs" role="tablist" aria-label="Giriş yöntemi">
+            <button type="button" class="auth-mode-btn active" data-auth-mode="quick" role="tab" aria-selected="true">Hızlı Giriş</button>
+            <button type="button" class="auth-mode-btn" data-auth-mode="signup" role="tab" aria-selected="false">E-posta Kayıt</button>
+            <button type="button" class="auth-mode-btn" data-auth-mode="signin" role="tab" aria-selected="false">Giriş Yap</button>
+          </div>
+
+          <form id="onboarding-form" class="onboarding-form" novalidate>
+            <div id="ob-email-wrap" class="auth-email-fields hidden">
+              <div class="form-row-2">
+                <label class="field">
+                  <span>E-posta</span>
+                  <input id="ob-email" type="email" autocomplete="email" placeholder="ornek@eposta.com" />
+                </label>
+                <label class="field">
+                  <span>Şifre</span>
+                  <input id="ob-password" type="password" autocomplete="current-password" minlength="6" placeholder="En az 6 karakter" />
+                </label>
+              </div>
+            </div>
+
+            <div id="ob-profile-fields" class="form-row-2">
+              <label class="field">
+                <span>Nickname (Rumuz)</span>
+                <input id="ob-nickname" type="text" maxlength="20" placeholder="Örn. KuzeyViper" required />
+              </label>
+              <label class="field">
+                <span>Yaş</span>
+                <input id="ob-age" type="number" min="13" max="99" placeholder="Örn. 22" required />
+              </label>
+            </div>
+
+            <div id="ob-channels-field" class="field">
+              <span>İlgilendiğin Kanalları Seç (En az 1)</span>
+              <div id="ob-games-grid" class="ob-games-grid"></div>
+            </div>
+
+            <div id="ob-error" class="form-error hidden"></div>
+            <div id="ob-info" class="form-info hidden"></div>
+            <button type="submit" id="ob-submit-btn" class="pill-cta full lg">Devam Et</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. FULL-BLEED UYGULAMA İSKELETİ (ZERO EMOJI, # KANAL MİMARİSİ) ================= -->
+    <div id="screen-app" class="app-shell hidden">
+      <!-- Mobil Kanal Menüsü Arka Planı -->
+      <div id="mobile-rail-backdrop" class="mobile-rail-backdrop hidden" aria-hidden="true"></div>
+      <!-- Sol Sabit Kanal Çubuğu (Discord / Finduo # Kanal Düzeni) -->
+      <aside id="channel-sidebar" class="channel-sidebar" aria-label="Kanallar">
+        <div class="sidebar-brand">
+          <div class="sidebar-brand-left">
+            <img src="./assets/hobbydash-logo.svg?v=13" alt="Hobbydash" class="logo-sm" width="34" height="34" />
+            <span class="wordmark sm">hobby<span class="wordmark-dash">dash</span></span>
+            <span id="cloud-status-pill" class="cloud-pill hidden" title="Supabase Frankfurt Canlı Bulut Bağlantısı">● Canlı</span>
+          </div>
+          <button id="btn-close-rail" class="svg-icon-btn mobile-only" type="button" aria-label="Kanal menüsünü kapat">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+
+        <div class="sidebar-section-label">
+          <span>KANALLAR</span>
+          <span>8</span>
+        </div>
+        <div id="game-rail-list" class="channel-list"></div>
+
+        <!-- Alt Sabit Kullanıcı Paneli -->
+        <div class="sidebar-user-dock">
+          <button id="btn-edit-profile" class="sidebar-user-btn" type="button" title="Profili Düzenle">
+            <span class="sidebar-avatar-wrap">
+              <span id="sidebar-avatar-char" class="sidebar-avatar">K</span>
+              <span id="top-avail-dot" class="online-dot"></span>
+            </span>
+            <span class="sidebar-user-text">
+              <strong id="top-nickname">Kullanıcı</strong>
+              <span id="top-meta">22 · Odaklı</span>
+            </span>
+          </button>
+
+          <div class="sidebar-user-controls">
+            <select id="availability-select" class="avail-select" aria-label="Müsaitlik durumu">
+              <option value="available">Müsait</option>
+              <option value="ingame">Seansta</option>
+              <option value="busy">Meşgul</option>
+            </select>
+            <button id="btn-theme" class="svg-icon-btn" type="button" title="Tema Değiştir" aria-label="Tema Değiştir">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            </button>
+            <button id="btn-sound" class="svg-icon-btn" type="button" title="Bildirim Sesi Aç/Kapa" aria-label="Bildirim Sesi Aç veya Kapat">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </button>
+            <button id="btn-logout" class="svg-icon-btn" type="button" title="Çıkış Yap" aria-label="Çıkış Yap">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Sağ Ana Çalışma Alanı (Full-Bleed, Çizgi Ayırıcılı) -->
+      <div class="main-viewport">
+        <!-- Sabit Kanal Başlık Çubuğu (Sol: Tam Kanal Başlığı | Sağ: Hızlı Aksiyonlar) -->
+        <header id="game-banner" class="channel-topbar">
+          <div class="channel-title-group">
+            <button id="btn-mobile-channels" class="ghost-btn sm mobile-only" type="button" aria-label="Kanalları aç" aria-controls="channel-sidebar" aria-expanded="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+              <span>Kanallar</span>
+            </button>
+            <span class="channel-hash" aria-hidden="true">#</span>
+            <h2 id="banner-name">online-oyunlar</h2>
+            <span id="banner-genre" class="channel-genre">Duo &amp; Takım</span>
+            <span id="banner-stats" class="channel-stats">0 aktif · 0 ilan</span>
+          </div>
+
+          <div class="channel-topbar-actions">
+            <button id="btn-smart-match" class="smart-match-btn" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span>Hızlı Eş Bul</span>
+            </button>
+            <button id="btn-open-invites" class="ghost-btn" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <span>İstekler</span>
+              <span id="invite-badge" class="count-badge">0</span>
+            </button>
+            <button id="btn-open-trust" class="ghost-btn" type="button" title="Takdir, Şikayet &amp; Gizlenenler">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Güven</span>
+            </button>
+          </div>
+        </header>
+
+        <!-- 2 Sütunlu Orta İçerik + Sağ Aktif Üyeler Paneli (3 Sütunlu Topluluk Mimarisi) -->
+        <div class="workspace-split">
+          <div class="workspace-center">
+            <!-- ÖNE ÇIKAN ORTALANMIŞ GÖRÜNÜM GEÇİŞ BARI (Maxim & Defne v21) -->
+            <div class="mode-tabs-bar">
+              <nav class="underline-tabs" role="tablist" aria-label="Kanal görünümleri">
+                <button id="tab-chat" class="u-tab hidden" type="button" role="tab" aria-selected="false">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <span>Kanal Sohbeti</span>
+                  <span id="tab-chat-count" class="u-tab-count">0</span>
+                </button>
+                <button id="tab-posts" class="u-tab active" type="button" role="tab" aria-selected="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></svg>
+                  <span>Seans İlanları</span>
+                  <span id="tab-posts-count" class="u-tab-count">0</span>
+                </button>
+                <button id="tab-players" class="u-tab" type="button" role="tab" aria-selected="false">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  <span>Aktif Profiller</span>
+                  <span id="tab-players-count" class="u-tab-count">0</span>
+                </button>
+              </nav>
+            </div>
+
+            <!-- İnce Filtre Çubuğu -->
+            <div class="filter-strip">
+          <div class="search-wrap">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="search-input" class="search-input" type="search" placeholder="İsim, etiket veya ilan metni ara..." />
+          </div>
+          <select id="age-filter" class="clean-select" aria-label="Yaş aralığı filtresi">
+            <option value="13-99">Tüm Yaşlar</option>
+            <option value="13-17">13 – 17 Yaş</option>
+            <option value="18-24">18 – 24 Yaş</option>
+            <option value="25-99">25+ Yaş</option>
+          </select>
+          <select id="role-filter" class="clean-select" aria-label="Kategori etiketi filtresi">
+            <option value="all">Tüm Etiketler</option>
+          </select>
+          <select id="meta-filter" class="clean-select hidden" aria-label="Kategori özel filtresi">
+            <option value="all">Tümü</option>
+          </select>
+          <div id="tempo-segment" class="tempo-segment">
+            <button class="filter-chip active" data-filter="all" type="button">Tümü</button>
+            <button class="filter-chip" data-filter="competitive" type="button">Odaklı</button>
+            <button class="filter-chip" data-filter="casual" type="button">Rahat</button>
+          </div>
+        </div>
+
+        <!-- İçerik Akış Sütunu -->
+        <main id="main-content" class="feed-canvas" tabindex="-1">
+          <!-- Kategoriye Özel Üst Araç Şeridi -->
+          <div id="category-utility-bar" class="category-utility-bar hidden"></div>
+
+          <!-- Hazır Açık Çalışma Masaları (Yalnızca Ders, Kitap ve Spor/Üretim) -->
+          <div id="cowork-tables-strip" class="cowork-tables-strip hidden"></div>
+
+          <!-- Aktif Eşleşmeler Şeridi -->
+          <div id="matched-bar" class="matched-bar hidden"></div>
+
+          <!-- SEKME 0: ALT KANAL CANLI YAZIŞMA BÖLÜMÜ (Sprint 8) -->
+          <section id="panel-subchat" class="hub-panel subchat-panel hidden">
+            <div class="subchat-shell">
+              <div class="subchat-head">
+                <div class="subchat-head-copy">
+                  <div class="subchat-title-row">
+                    <span class="subchat-hash">#</span>
+                    <h3 id="subchat-title">League of Legends</h3>
+                    <span id="subchat-msg-count" class="subchat-badge">0 mesaj</span>
+                  </div>
+                  <p id="subchat-topic" class="subchat-topic">Alt kanal canlı yazışma odası</p>
+                </div>
+                <div class="subchat-head-actions">
+                  <span class="privacy-note">Görünürlük: Yalnızca İsim, Yaş &amp; Tempo · ||spoiler|| destekli</span>
+                  <button type="button" id="btn-subchat-to-post" class="ghost-btn sm">+ Bu Alt Kanalda İlan Aç</button>
+                </div>
+              </div>
+
+              <div id="subchat-messages" class="subchat-messages" aria-live="polite"></div>
+
+              <div class="subchat-quick-chips" id="subchat-quick-chips">
+                <button type="button" class="subchat-chip" data-subchip="Akşam sakin eş / duo arıyorum, müsait olan var mı?">Eş / Duo Ara</button>
+                <button type="button" class="subchat-chip" data-subchip="Oda açtım, birlikte başlamak isteyen yazabilir!">Oda Kurdum</button>
+                <button type="button" class="subchat-chip" data-subchip="Selamlar! Şu an aktif olan var mı?">Selam Ver</button>
+              </div>
+
+              <form id="subchat-form" class="subchat-form">
+                <input id="subchat-input" type="text" maxlength="400" autocomplete="off" placeholder="Alt kanala mesaj yaz..." />
+                <button type="submit" class="pill-cta sm">Gönder</button>
+              </form>
+            </div>
+          </section>
+
+          <!-- SEKME 1: SEANS İLAN AKIŞI -->
+          <section id="panel-posts" class="hub-panel">
+            <!-- İlan Oluşturucu -->
+            <form id="post-composer" class="composer-shell">
+              <div id="composer-trigger" class="composer-trigger">
+                <div class="composer-trigger-top">
+                  <span id="composer-avatar" class="composer-avatar">K</span>
+                  <button type="button" id="composer-pill-btn" class="composer-pill-input">
+                    <span id="composer-trigger-text">Bu kanalda ne arıyorsun? Yeni bir seans ilanı oluştur...</span>
+                  </button>
+                  <button type="button" id="btn-toggle-composer" class="pill-cta sm">İlan Oluştur</button>
+                </div>
+                <div class="composer-quick-row">
+                  <button type="button" class="composer-mode-btn" data-quick-slots="1">1v1 Eş / Duo Ara</button>
+                  <span class="dot-sep">·</span>
+                  <button type="button" class="composer-mode-btn" data-quick-slots="2">Grup / Oda Kur</button>
+                  <span class="dot-sep">·</span>
+                  <button type="button" class="composer-mode-btn" data-quick-slots="1" data-quick-focus="role">Etiket &amp; Detay Ekle</button>
+                </div>
+              </div>
+
+              <div id="composer-body" class="composer-body hidden">
+                <div class="composer-top">
+                  <div class="composer-open-head">
+                    <span id="composer-open-avatar" class="composer-avatar sm">K</span>
+                    <div>
+                      <span class="eyebrow" id="composer-title">YENİ SEANS İLANI</span>
+                      <div class="privacy-note">Görünürlük: Yalnızca İsim, Yaş ve Aktivite Tempon</div>
+                    </div>
+                  </div>
+                  <button type="button" id="btn-close-composer" class="ghost-btn sm">Vazgeç</button>
+                </div>
+                <textarea id="post-text" rows="3" maxlength="260" placeholder="Kısa ve net bir ilan yaz..."></textarea>
+                <div id="composer-extra-fields" class="composer-extra-fields hidden"></div>
+                <div class="composer-foot">
+                  <div class="composer-options">
+                    <label class="inline-opt">
+                      <span>Aranan</span>
+                      <select id="post-slots">
+                        <option value="1">1 Eş (+1)</option>
+                        <option value="2">Mini Grup (+2)</option>
+                        <option value="3">Grup (+3)</option>
+                        <option value="4">Oda (+4)</option>
+                      </select>
+                    </label>
+                    <label class="inline-opt">
+                      <span>Etiket</span>
+                      <select id="post-role">
+                        <option value="">Fark Etmez</option>
+                      </select>
+                    </label>
+                    <label class="inline-check">
+                      <input id="post-mic" type="checkbox" />
+                      <span>Sesli İletişim</span>
+                    </label>
+                  </div>
+                  <button type="submit" class="pill-cta">İlanı Yayınla</button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Akış Ayırıcı -->
+            <div class="feed-divider">
+              <span class="feed-divider-title">AKTİF SEANS İLANLARI</span>
+              <span id="posts-count-pill" class="feed-count-pill">0</span>
+              <span class="feed-divider-line" aria-hidden="true"></span>
+            </div>
+
+            <div id="posts-list" class="posts-list"></div>
+          </section>
+
+          <!-- SEKME 2: AKTİF PROFİLLER -->
+          <section id="panel-players" class="hub-panel hidden">
+            <div class="privacy-banner">
+              Gizlilik İlkesi: Diğer kişilerin profillerinde yalnızca <strong>İsim, Yaş ve Aktivite Temposu</strong> gösterilir.
+            </div>
+            <div id="players-grid" class="players-grid"></div>
+          </section>
+        </main>
+          </div>
+
+          <!-- SAĞ BAĞLAM PANELİ: KANALDA AKTİF ÜYELER & ÖZET (3-Alan Gizlilik Kuralı) -->
+          <aside id="right-context-rail" class="right-context-rail" aria-label="Kanalda Aktif Üyeler"></aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. TAM EKRAN SENKRONİZE ÇALIŞMA ODASI (CO-WORK ROOM — YALNIZCA DERS / KİTAP / ÜRETİM) -->
+    <section id="screen-cowork" class="cowork-screen hidden" aria-label="Senkronize Çalışma Odası"></section>
+
+    <!-- İSTEKLER MERKEZİ ÇEKMECESİ -->
+    <aside id="invites-drawer" class="drawer hidden" aria-label="Aktivite Eşleşme İstekleri">
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow">EŞLEŞME MERKEZİ</span>
+          <h3>İstekler &amp; Eşleşmeler</h3>
+        </div>
+        <button id="btn-close-invites" class="svg-icon-btn" type="button" aria-label="Kapat">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="invites-content" class="drawer-body"></div>
+    </aside>
+
+    <!-- GENEL MODAL KAPSIYICI -->
+    <div id="modal-backdrop" class="modal-backdrop hidden">
+      <div id="modal-box" class="modal-box" role="dialog" aria-modal="true"></div>
+    </div>
+
+    <!-- SAĞ ALT SABİT FACEBOOK MESSENGER TARZI SOHBET PORTALI -->
+    <div id="chat-dock" class="chat-dock hidden" aria-label="Canlı Sohbet Portalı"></div>
+
+    <!-- MOBİL ALT NAVİGASYON ÇUBUĞU (<=960px, PWA Safe-Area Uyumlu, 5 Ana Sekme) -->
+    <nav id="mobile-bottom-nav" class="mobile-bottom-nav hidden" aria-label="Mobil alt menü">
+      <button type="button" id="mob-nav-channels" class="mob-nav-item" aria-controls="channel-sidebar">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></svg>
+        <span>Kanallar</span>
+      </button>
+      <button type="button" id="mob-nav-feed" class="mob-nav-item active">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></svg>
+        <span>Akış</span>
+      </button>
+      <button type="button" id="mob-nav-invites" class="mob-nav-item">
+        <span class="mob-nav-icon-wrap">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span id="mob-invite-badge" class="mob-nav-badge hidden">0</span>
+        </span>
+        <span>İstekler</span>
+      </button>
+      <button type="button" id="mob-nav-chats" class="mob-nav-item">
+        <span class="mob-nav-icon-wrap">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span id="mob-chat-badge" class="mob-nav-badge hidden">0</span>
+        </span>
+        <span>Sohbetler</span>
+      </button>
+      <button type="button" id="mob-nav-profile" class="mob-nav-item">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span>Profil</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Supabase JS v2 (Pinned CDN — sıfır derleme ile gerçek Auth, Postgres, Realtime & Storage) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+  <!-- Kerem: Çekirdek Mantık, Gizlilik Projeksiyonu & XSS Güvenliği -->
+  <script defer src="./src/core/core.js?v=33"></script>
+  <!-- Emre: 8 Senkronize Aktivite Kategorisi, Veri Deposu, 2-Sekme & Supabase Bulut Servisi -->
+  <script defer src="./src/data/catalog.js?v=18"></script>
+  <script defer src="./src/services/platformService.js?v=33"></script>
+  <script defer src="./src/services/supabaseCloud.js?v=33"></script>
+  <!-- Defne: Hobbydash Arayüz Kontrolcüsü -->
+  <script defer src="./src/ui/appController.js?v=33"></script>
+  <!-- PWA Service Worker (Yalnızca HTTP/HTTPS üzerinde güvenle kayıt olur) -->
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

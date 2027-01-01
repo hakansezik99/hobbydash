@@ -1,0 +1,20 @@
+{
+  "name": "Hobbydash — Senkronize Hobi & Aktivite Eşi",
+  "short_name": "Hobbydash",
+  "description": "8 kategoride canlı alt kanallar, seans ilanları, 3-2-1 senkron sayaç ve Co-Work çalışma odaları.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./assets/hobbydash-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
